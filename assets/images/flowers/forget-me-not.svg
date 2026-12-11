@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 112 146">
+  <defs>
+    <g id="blossom">
+      <path d="M0-2C-5-4-4-10 0-10S5-4 2-2C6-5 11-2 10 2S4 6 2 3C6 8 3 11-1 10S-5 6-2 3C-4 8-10 7-11 3S-7-4-3-2C-8-3-8-8-5-9Q-2-10 0-2Z" stroke="#557e9d" stroke-width=".75" stroke-linejoin="round"/>
+      <circle r="2.4" fill="#f6d278"/>
+      <circle r=".8" fill="#a47748"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#758c6c" stroke-width="1.65" stroke-linecap="round">
+    <path d="M54 136Q59 94 55 66Q52 40 57 23"/>
+    <path d="M55 113Q43 77 29 63Q22 53 20 44M45 91Q37 76 36 65"/>
+    <path d="M55 104Q66 69 77 55Q83 47 85 36M64 77Q75 65 92 65"/>
+    <path d="M55 70Q60 50 69 43M42 84Q32 77 25 80M56 46Q48 39 45 32"/>
+  </g>
+  <g fill="#98ac82" stroke="#6f866a" stroke-width=".65">
+    <path d="M55 119Q38 111 35 98Q47 103 55 119Z"/>
+    <path d="M58 110Q64 94 77 87Q76 99 58 110Z"/>
+    <path d="M43 96Q31 94 24 89Q35 85 43 96Z"/>
+    <path d="M68 72Q75 69 80 58Q71 61 68 72Z"/>
+    <path d="M56 87Q45 78 45 71Q53 76 56 87Z"/>
+  </g>
+  <ellipse cx="45" cy="31" rx="3.5" ry="4.7" fill="#a0b9d5" transform="rotate(-24 45 31)"/>
+  <ellipse cx="25" cy="80" rx="4.5" ry="3" fill="#adc0d9"/>
+  <use href="#blossom" xlink:href="#blossom" transform="translate(57 21) scale(0.96) rotate(8)" fill="#84add5"/>
+  <use href="#blossom" xlink:href="#blossom" transform="translate(20 43) scale(0.88) rotate(16)" fill="#a8c4e0"/>
+  <use href="#blossom" xlink:href="#blossom" transform="translate(36 63) scale(0.75) rotate(-14)" fill="#7faad2"/>
+  <use href="#blossom" xlink:href="#blossom" transform="translate(69 43) scale(0.82) rotate(20)" fill="#a4c2e0"/>
+  <use href="#blossom" xlink:href="#blossom" transform="translate(86 35) scale(0.99) rotate(-14)" fill="#84a8ce"/>
+  <use href="#blossom" xlink:href="#blossom" transform="translate(93 65) scale(0.76) rotate(7)" fill="#98b8db"/>
+</svg>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf2e7">
+<title>Bloom for You · 1218</title>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/config.js"></script>
+<script defer src="js/main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="brand"><span class="brand-mark" aria-hidden="true">✿</span><span data-copy="name"></span></div>
+  <span class="edition">THE BIRTHDAY EDITION</span>
+  <button id="music" class="music" type="button" aria-pressed="false" aria-label="播放音乐" hidden>♫</button>
+  <span id="music-status" class="sr-only" role="status"></span>
+</header>
+<main>
+  <section class="chapter cover" id="chapter-1" aria-labelledby="title-1">
+    <div class="cover-copy">
+      <p class="eyebrow">CHAPTER 01 <span></span> THE FLOWER SHOP</p>
+      <h1 id="title-1" tabindex="-1" data-copy="chapters.0.title"></h1>
+      <p class="cover-intro" data-copy="chapters.0.intro"></p>
+      <div class="notice">
+        <p class="notice-title">✦　<span data-copy="noticeTitle"></span></p>
+        <div id="notice-lines"></div>
+      </div>
+      <button class="action" id="open-shop" type="button"><span data-copy="openShop"></span><span aria-hidden="true">↗</span></button>
+    </div>
+    <figure class="cover-art">
+      <div class="shop-picture">
+        <img id="storefront" width="680" height="630" alt="窗前摆满鲜花的街角花店">
+        <span class="shop-sign" aria-hidden="true" data-copy="name"></span>
+        <span class="opening-door" aria-hidden="true"></span>
+        <button class="door-hotspot" type="button" aria-labelledby="open-shop"><span aria-hidden="true">✦</span></button>
+      </div>
+      <figcaption><span>FIG. 01</span><span data-copy="name"></span><span data-copy="editionDate"></span></figcaption>
+    </figure>
+  </section>
+  <section class="chapter inner" id="chapter-2" aria-labelledby="title-2" hidden>
+    <p class="eyebrow">CHAPTER 02 <span></span> PICK YOUR FLOWERS</p>
+    <h2 id="title-2" tabindex="-1" data-copy="chapters.1.title"></h2>
+    <p class="scene-intro" data-copy="chapters.1.intro"></p>
+    <p class="scene-intro" data-copy="chapters.1.instruction"></p>
+    <div class="floral-display" id="flower-shelf"></div>
+    <div class="blessing" id="blessing" role="status"></div>
+    <div class="basket-row">
+      <div class="basket" aria-hidden="true"><div id="basket-flowers"></div><span></span></div>
+      <p><span data-copy="basket"></span> <strong id="progress" aria-live="polite"></strong></p>
+    </div>
+    <button class="action" id="go-wrap" type="button" hidden><span data-copy="goWrap"></span><span aria-hidden="true">↗</span></button>
+  </section>
+  <section class="chapter inner" id="chapter-3" aria-labelledby="title-3" hidden>
+    <p class="eyebrow">CHAPTER 03 <span></span> A BOUQUET FOR YOU</p>
+    <h2 id="title-3" tabindex="-1" data-copy="chapters.2.title"></h2>
+    <p class="scene-intro" data-copy="chapters.2.intro"></p>
+    <div id="wrapping-bouquet"></div>
+    <button class="action" id="tie-ribbon" type="button" data-copy="tieRibbon"></button>
+    <button class="action" id="go-letter" type="button" hidden><span aria-hidden="true">✉</span><span data-copy="goLetter"></span></button>
+  </section>
+  <section class="chapter inner letter-chapter" id="chapter-4" aria-labelledby="title-4" hidden>
+    <p class="eyebrow">CHAPTER 04 <span></span> A LETTER FOR MOM</p>
+    <h2 id="title-4" tabindex="-1" data-copy="chapters.3.title"></h2>
+    <button class="envelope-button" id="open-letter" type="button" aria-controls="letter" aria-expanded="false">
+      <span class="envelope" aria-hidden="true"><span class="flap"></span><span class="seal">♥</span></span>
+      <span data-copy="openLetter"></span>
+    </button>
+    <article class="letter" id="letter" aria-label="生日信件" tabindex="-1" hidden>
+      <div class="letter-rule" aria-hidden="true">✦</div>
+      <p class="salutation" data-copy="letter.salutation"></p>
+      <div id="letter-body"></div>
+      <p class="signature"><span data-copy="letter.signature"></span><br><time data-copy="letter.date"></time></p>
+    </article>
+    <div id="finale" hidden>
+      <div class="final-flowers" aria-hidden="true" id="final-flowers"></div>
+      <p class="birthday" data-copy="birthday"></p>
+      <div id="final-bouquet"></div>
+      <button class="action" id="restart" type="button" data-copy="restart"></button>
+    </div>
+  </section>
+</main>
+<footer class="footer"><span data-copy="footer"></span><div class="page-dots" id="page-dots" aria-label="章节进度"><i></i><i></i><i></i><i></i></div><span id="page-count">01 / 04</span></footer>
+<noscript>请开启 JavaScript，再打开妈妈的专属花店。</noscript>
+</body>
+</html>

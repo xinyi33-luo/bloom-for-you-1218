@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 112 146">
+  <defs>
+    <linearGradient id="leaf" x2="0" y2="1"><stop stop-color="#a2b085"/><stop offset="1" stop-color="#738b72"/></linearGradient>
+    <radialGradient id="head" cx=".42" cy=".3" r=".7"><stop stop-color="#dce0ee"/><stop offset="1" stop-color="#899fbe"/></radialGradient>
+    <g id="floret">
+      <path d="M0 0C-6-1-8-7-3-8Q1-9 2-3Q5-8 8-4Q11 0 4 1Q10 4 6 7Q2 10 1 4Q-3 10-7 6Q-11 3 0 0Z"/>
+      <circle r="1.25" fill="#e8dfbd" stroke="none"/>
+    </g>
+  </defs>
+  <path d="M55 136Q56 101 56 56M55 112L33 94M56 102L83 82" fill="none" stroke="#718768" stroke-width="2.8" stroke-linecap="round"/>
+  <g fill="url(#leaf)" stroke="#677a63" stroke-width=".9">
+    <path d="M55 113Q35 115 20 97L22 93L17 87L21 84L16 76L24 78L27 75L32 80L37 79Q53 91 55 113Z"/>
+    <path d="M57 103Q58 84 69 76L74 76L78 70L82 72L89 67L89 74L94 77L90 82L91 86Q81 102 57 103Z"/>
+  </g>
+  <path d="M54 112Q41 94 21 80M58 102Q72 87 88 72M43 99L36 97M73 89L78 89" fill="none" stroke="#5f795f" stroke-width=".85" opacity=".7"/>
+  <path d="M18 43Q17 26 33 19Q42 9 57 14Q73 9 85 22Q97 29 94 45Q101 57 86 66Q79 77 61 74Q45 80 34 69Q17 68 18 43Z" fill="url(#head)" stroke="#7b91ac" stroke-width="1.1"/>
+  <g stroke="#788fac" stroke-width=".65" stroke-linejoin="round">
+    <use href="#floret" xlink:href="#floret" transform="translate(31 31) rotate(15)" fill="#aabbd7"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(44 23) rotate(-16)" fill="#c3cbe4"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(58 21) rotate(15)" fill="#cbd4e8"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(72 24) rotate(26)" fill="#b4bedb"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(84 34) rotate(-17)" fill="#a1b2d0"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(26 45) rotate(29)" fill="#9db2d1"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(40 38) rotate(0)" fill="#b3c8df"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(54 35) rotate(-15)" fill="#d3d9ed"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(68 36) rotate(14)" fill="#c2cde4"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(81 48) rotate(21)" fill="#aabdd8"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(30 58) rotate(-22)" fill="#a4bad6"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(44 52) rotate(15)" fill="#abc2df"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(58 49) rotate(25)" fill="#c4d4e8"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(71 51) rotate(-17)" fill="#b0c7e0"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(84 59) rotate(12)" fill="#98adcb"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(46 65) rotate(-8)" fill="#a4bad6"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(60 65) rotate(11)" fill="#b8cde4"/>
+    <use href="#floret" xlink:href="#floret" transform="translate(73 64) rotate(21)" fill="#9fb6d4"/>
+  </g>
+</svg>
